@@ -25,7 +25,7 @@ print(not True)
 # example 
 x = 3
 y = 5
-print(not (x<y))
+print(not (x<y))               
 
 
 # ``````````````````````````````````````````````````````````````
@@ -51,5 +51,19 @@ print("OR:", p==q or p<q)
 
 
 # ``````````````````````````````````````````````````````````````
-         
+x , y, z = "apple" , "mango", "cherry"
+print(x, y, z)
+print(x+z)
 
+
+fruits = ["red", "yellow", "pink"]
+x, y, z = fruits
+print(x)
+print(y)
+print(z)
+
+
+x = str(3)    # x will be '3'
+y = int(3)    # y will be 3
+z = float(3)  # z will be 3.0
+print(x,y,z)
